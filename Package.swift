@@ -18,7 +18,7 @@ let package = Package(
         .package(
             name: "AlCore",
             url: "https://github.com/Alviere/alviere-core-ios.git",
-            .exact("0.9.29")
+            .exact("0.9.30")
         )
     ],
     targets: [
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "RemittancesSDK",
-            url: "https://github.com/Alviere/alviere-remittances-ios/releases/download/0.9.29/RemittancesSDK.xcframework.zip",
-            checksum: "3df3b262ce1cd88e58c992503f3181882ca4d8908cd45948d138d885d5f0bddf"
+            url: "https://github.com/Alviere/alviere-remittances-ios/releases/download/0.9.30/RemittancesSDK.xcframework.zip",
+            checksum: "f7f3c21f6b1c32e6f1efef3faff8bab85b8649b4a0b3176d04edca86f20da47b"
         )
     ]
 )
