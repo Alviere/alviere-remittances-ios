@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.9.33] 2026-12-10
+
+### Changed
+- Alcore integration update.
+- Separate card payout method pan (request) and pan_last_4 (response) values.
+- Update minimum supported version to iOS 15.0.
+
+
 ## [0.9.32] 2026-07-22
 
 ### Changed
@@ -13,6 +21,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Deprecated
 - CocoaPods is being deprecated following the announced sunset of the Trunk. We will continue publishing releases while it remains available and reliable, but cannot guarantee support long term. Carthage will be supported only for the same period. We recommend migrating to **Swift Package Manager (SPM)**, our primary distribution method going forward, so we can focus our efforts on a single distribution channel.
+
+
+## [0.9.30] 2026-01-13
+
+### Changed
+- Alcore integration update.
 
 
 ## [0.9.29] 2025-08-25
